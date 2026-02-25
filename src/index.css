@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #1f2329;
+}
+
+
+.mainContainer {
+
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+.todoBox {
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  width: 350px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+}
+
+
+
+h2 {
+
+  margin-bottom: 20px;
+
+}
+
+
+.inputBox {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 15px;
+
+}
+
+
+input {
+
+  flex: 1;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid gray;
+
+}
+
+
+button {
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #007bff;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+
+button:hover {
+
+  background: #0056b3;
+
+}
+
+
+
+ul {
+
+  list-style: none;
+
+  padding: 0;
+
+  margin-top: 15px;
+
+}
+
+
+
+li {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  background: #f4f4f4;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  margin-bottom: 10px;
+
+}
+
+
+
+.done {
+
+  text-decoration: line-through;
+
+  color: gray;
+
+}
+
+
+
+.counter {
+
+  font-size: 14px;
+
+  margin-top: 10px;
+
+  color: #555;
+
+}
+
+
+
+.filters {
+
+  margin-top: 10px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+}
